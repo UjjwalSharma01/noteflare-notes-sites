@@ -1,0 +1,36 @@
+{
+  "site": {
+    "title": "Notes",
+    "description": "Notes published from Securit Testing",
+    "baseUrl": "https://noteflare-notes-sites-notes.pages.dev",
+    "language": "en",
+    "author": ""
+  },
+  "theme": {
+    "darkMode": "toggle"
+  },
+  "nav": [
+    {
+      "title": "Home",
+      "url": "/"
+    },
+    {
+      "title": "Tags",
+      "url": "/tags/"
+    }
+  ],
+  "features": {
+    "search": true,
+    "backlinks": true,
+    "tags": true,
+    "graph": true,
+    "math": true,
+    "syntaxHighlight": true,
+    "rss": true,
+    "sitemap": true
+  },
+  "build": {
+    "contentDir": "content",
+    "outDir": "public"
+  }
+}
